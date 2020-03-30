@@ -13,8 +13,8 @@ Il Client ha due classi chiamate "**ClientTCP**" e "**ThreadAscolto**".
 
 ### SERVER
 Il Server ha tre classi chiamate "**ServerTCP**", "**SocketWorker**", "**GestoreMessaggi**". 
-* LA classe "ServerTCP", la quale contiene il main, chiede il numero di porta all'utente sulla quale vuole che resti in ascolto; anche nel server la comunicazione viene stabilita attraverso un socket. Al''interno della classe viene creato un oggetto "SocketWorker" il quale gestirà un singolo client, per questo ogni client ha un suo thread. 
-* la classe "SocketWorker" implementa il metodo "run" il quale viene lanciato subito dopo la creazione di un nuovo thread. Questa classe oltre ad implementare l'interfaccia Runnable, implementa anche le interfacce "InvioMessaggio" e "RiceviMesssaggio" che sono utili ai worker per inviare e notificare l'arrivo di messaggi ed è per questo che sono essenziali per gestire la comunicazione.
+* La classe "ServerTCP", la quale contiene il main, chiede il numero di porta all'utente sulla quale vuole che resti in ascolto; anche nel server la comunicazione viene stabilita attraverso un socket. Al''interno della classe viene creato un oggetto "SocketWorker" il quale gestirà un singolo client, per questo ogni client ha un suo thread. 
+* La classe "SocketWorker" implementa il metodo "run" il quale viene lanciato subito dopo la creazione di un nuovo thread. Questa classe oltre ad implementare l'interfaccia Runnable, implementa anche le interfacce "InvioMessaggio" e "RiceviMesssaggio" che sono utili ai worker per inviare e notificare l'arrivo di messaggi ed è per questo che sono essenziali per gestire la comunicazione.
 * La classe "GestoreMessaggi" permette ai vari worker di gestire la comunicazione tra di loro. All'interno del costruttore viene richiamato il metodo "AggiungiClient" il quale inserirà all'interno di un arrayList tutte le informazioni del client,perciò l'arrayList funziona da contenitore. 
 
 ## IL PROTOCOLLO TCP
