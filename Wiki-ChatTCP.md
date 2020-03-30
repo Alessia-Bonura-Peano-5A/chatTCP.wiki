@@ -19,8 +19,4 @@ Il Server ha tre classi chiamate "**ServerTCP**", "**SocketWorker**", "**Gestore
 
 ## IL PROTOCOLLO TCP
 Il protocollo TCP è costituita da Clients che richiedono un servizio, che possono essere di connessione o di informazioni, ad un Server, fornitore del servizio stesso. 
-Il protocollo TCP garantisce un trasporto affidabile del pacchetto. In particolar modo si dice che esso garantisca un trasporto:
-*  **Orientato alla connessione**: prima dell'inizio di qualsiasi trasmissione, il protocollo TCP stabilisce tra i due host una connessione, ovvero un canale privilegiato sul quale veicolare i pacchetti. La connessione si costituisce di più sessioni, ovvero viene sospesa quando non vengono rilevati pacchetti in arrivo o in partenza. 
-* **Senza errori**: a livello di bit, il pacchetto non deve subire cambiamenti o modifiche compromettenti l'informazione.
-* **Senza perdite**: se una singola informazione è distribuita in più di un pacchetto, essa non deve subire perdite, ovvero il protocollo deve assicurare che tutti i pacchetti arrivino a destinazione. 
-* **In ordine**: i pacchetti devono partire ed arrivare con un ordine prestabilito, affinché l'informazione non sia inconsistente. 
+Il protocollo TCP garantisce un trasporto affidabile del pacchetto. 
